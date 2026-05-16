@@ -1,0 +1,88 @@
+.content {
+  padding: 30px 30px 0;
+
+  > div:nth-child(1) {
+    margin-bottom: 20px;
+  }
+
+  .loginBtn {
+    text-align: right;
+    margin-top: 20px;
+
+    button {
+      width: 30%;
+    }
+  }
+}
+
+.tabButtons {
+  display: flex;
+  border-bottom: 1px solid #e0e0e0;
+  margin-bottom: 20px;
+}
+
+.tabButtons button {
+  flex: 1;
+  padding: 10px;
+  border-bottom: 2px solid transparent;
+  font-size: 14px;
+}
+
+.activeTab {
+  border-bottom-color: #137cbd !important;
+  color: #137cbd !important;
+  font-weight: 500;
+}
+
+.qrContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 20px;
+  min-height: 300px;
+}
+
+.qrImg {
+  width: 200px;
+  height: 200px;
+  margin-bottom: 20px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+}
+
+.qrContainer p {
+  margin: 10px 0;
+  color: #666;
+  font-size: 14px;
+  text-align: center;
+}
+
+.scanned {
+  color: #0f9960;
+  font-weight: 500;
+}
+
+.success {
+  color: #0f9960;
+  font-weight: 600;
+}
+
+.passwordLogin {
+  padding: 20px 0;
+}
+
+.passwordLogin input {
+  margin-bottom: 15px;
+}
+
+.hint {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #fff3cd;
+  border: 1px solid #ffc107;
+  border-radius: 4px;
+  color: #856404;
+  font-size: 12px;
+  text-align: center;
+}
